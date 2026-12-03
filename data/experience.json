@@ -1,0 +1,184 @@
+{
+  "sections": [
+    {
+      "title": "Expériences professionnelles",
+      "organizations": [
+        {
+          "name": "MW Programmation SA",
+          "roles": [
+            {
+              "title": "Développeur et responsable de projet",
+              "start": 2022,
+              "end": null,
+              "categories": [
+                {
+                  "title": "Architecture et développement logiciel",
+                  "items": [
+                    "Conception et développement de symbYoZ, une plateforme visant à standardiser et automatiser la création de postprocesseurs FAO.",
+                    "Définition de l’architecture logicielle et conception d’interfaces homme-machine.",
+                    "Développement de composants logiciels modulaires en C#/.NET et WPF.",
+                    "Développement de solutions de représentation numérique des machines et des processus d’usinage."
+                  ]
+                },
+                {
+                  "title": "Gestion de projet et coordination",
+                  "items": [
+                    "Coordination des activités de développement selon les principes Agile.",
+                    "Planification, priorisation et suivi des développements avec GitLab.",
+                    "Contribution à la définition des orientations techniques du projet."
+                  ]
+                },
+                {
+                  "title": "Qualité logicielle et DevOps",
+                  "items": [
+                    "Modernisation des méthodes et outils de développement.",
+                    "Mise en place de tests unitaires et de tests d’intégration.",
+                    "Automatisation des processus de compilation, de test et de déploiement avec GitLab CI/CD."
+                  ]
+                },
+                {
+                  "title": "Expertise industrielle",
+                  "items": [
+                    "Développement, maintenance et personnalisation de postprocesseurs FAO Alphacam.",
+                    "Formation et accompagnement technique des clients.",
+                    "Support technique auprès des clients italophones."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Tornos",
+          "roles": [
+            {
+              "title": "Machine Application Software & HMI Concept Leader",
+              "start": 2015,
+              "end": 2022
+            },
+            {
+              "title": "Machine Control Engineer",
+              "start": 2014,
+              "end": 2015
+            },
+            {
+              "title": "Chef de groupe Application Software et décolletage",
+              "start": 2012,
+              "end": 2013
+            },
+            {
+              "title": "Ingénieur junior Application Software",
+              "start": 2009,
+              "end": 2011
+            },
+            {
+              "title": "Apprenti polymécanicien",
+              "start": 2005,
+              "end": 2009,
+              "categories": [
+                {
+                  "items": [
+                    "Fabrication sur machines conventionnelles et CNC.",
+                    "Décolletage.",
+                    "Montage mécanique et électrique.",
+                    "Métrologie."
+                  ]
+                }
+              ]
+            }
+          ],
+          "highlights": {
+            "title": "Responsabilités et réalisations de 2009 à 2022",
+            "categories": [
+              {
+                "title": "Leadership et gestion de projet",
+                "items": [
+                  "Encadrement d’équipes d’ingénieurs.",
+                  "Participation à la planification des projets R&D et à la définition des roadmaps technologiques."
+                ]
+              },
+              {
+                "title": "Développement logiciel",
+                "items": [
+                  "Conception et développement de fonctionnalités pour les logiciels de programmation CNC TISIS et TB-DECO.",
+                  "Développement de procédés d’usinage et de cycles de programmation complexes.",
+                  "Contribution à la conception de l’interface homme-machine TISIS-Pilot.",
+                  "Développement de solutions adaptées à différentes gammes de machines-outils."
+                ]
+              },
+              {
+                "title": "Innovation",
+                "items": [
+                  "Contribution à la conception de la micromachine de décolletage SwissQuantum.",
+                  "Participation au développement de solutions de programmation low-code.",
+                  "Contribution à des innovations technologiques ayant fait l’objet de dépôts de brevets.",
+                  "Participation au comité du processus d’innovation."
+                ]
+              },
+              {
+                "title": "Qualité et transmission des connaissances",
+                "items": [
+                  "Mise en place du système qualité ISO 9001 pour le département R&D Software.",
+                  "Validation des logiciels et des procédés d’usinage sur machine.",
+                  "Rédaction de spécifications et de documentations techniques.",
+                  "Formation des équipes internes."
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Engagements et responsabilités",
+      "organizations": [
+        {
+          "name": "Collège d’experts francophones pour les métiers mécaniques CFC et AFP",
+          "roles": [
+            {
+              "title": "Chef expert adjoint et responsable IT",
+              "start": 2025,
+              "end": null,
+              "categories": [
+                {
+                  "items": [
+                    "Soutien du chef expert dans l’organisation et la coordination d’un collège de plus de 90 experts.",
+                    "Conception, développement et maintenance des solutions informatiques du collège.",
+                    "Contribution à la digitalisation des processus organisationnels."
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Expert aux examens CFC et AFP",
+              "start": 2013,
+              "end": null,
+              "categories": [
+                {
+                  "items": [
+                    "Suivi et évaluation des examens finaux.",
+                    "Évaluation des examens de validation des acquis de l’expérience.",
+                    "Conception, surveillance et correction des examens partiels."
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Responsable du groupe des examens partiels",
+              "start": 2019,
+              "end": 2024,
+              "categories": [
+                {
+                  "items": [
+                    "Organisation des examens partiels.",
+                    "Coordination d’une équipe de 20 experts."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

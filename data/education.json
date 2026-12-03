@@ -1,0 +1,93 @@
+{
+  "sections": [
+    {
+      "title": "Formation supérieure",
+      "entries": [
+        {
+          "institution": "HE-Arc",
+          "title": "MAS en développement logiciel",
+          "period": "2025 – Aujourd’hui",
+          "description": "Master of Advanced Studies",
+          "status": "En cours",
+          "featured": true
+        },
+        {
+          "institution": "HE-Arc",
+          "title": "CAS en développement d’applications web",
+          "period": "2025 – 2026"
+        },
+        {
+          "institution": "HE-Arc",
+          "title": "CAS en développement logiciel et traitement des données",
+          "period": "2025"
+        },
+        {
+          "institution": "MIT",
+          "title": "Transformation digitale",
+          "period": "2022 – 2024"
+        }
+      ]
+    },
+    {
+      "title": "Formation professionnelle",
+      "entries": [
+        {
+          "institution": "CEFF",
+          "title": "Contremaître d’industrie",
+          "period": "2011 – 2014"
+        },
+        {
+          "institution": "CEFF",
+          "title": "Chef d’équipe en industrie",
+          "period": "2009 – 2011"
+        },
+        {
+          "institution": "Tornos / EPAM",
+          "title": "Apprentissage de polymécanicien",
+          "period": "2005 – 2009"
+        }
+      ]
+    },
+    {
+      "title": "Formation continue et perfectionnements",
+      "entries": [
+        {
+          "institution": "CIP",
+          "title": "Initiation en horlogerie",
+          "period": "2018"
+        },
+        {
+          "institution": "CIP",
+          "title": "Coaching",
+          "period": "2017 – 2018"
+        },
+        {
+          "institution": "HE-Arc",
+          "title": "Programmation C# et WPF",
+          "period": "2016",
+          "status": "Formation suivie"
+        },
+        {
+          "institution": "Avenir formation",
+          "title": "Anglais",
+          "period": "2015 – 2016"
+        },
+        {
+          "institution": "Avenir formation",
+          "title": "Gestion de projet",
+          "period": "2011"
+        },
+        {
+          "institution": "Avenir formation",
+          "title": "Organisation industrielle",
+          "period": "2011"
+        },
+        {
+          "institution": "École italienne",
+          "title": "Italien",
+          "period": "1997 – 2004"
+        }
+      ]
+    }
+  ]
+}

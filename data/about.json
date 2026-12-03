@@ -1,0 +1,95 @@
+{
+  "name": "Dolci Marco",
+  "portrait": null,
+  "biography": [
+    "Curieux et passionné par la technologie, j’aime comprendre, concevoir et améliorer les systèmes qui m’entourent. Mon parcours, à la croisée de la mécanique et de l’informatique, m’a permis de développer une approche associant rigueur technique, créativité et pragmatisme.",
+    "J’accorde une importance particulière à l’apprentissage continu, au partage des connaissances et à la recherche de solutions durables. En dehors de mon activité professionnelle, je cultive également un intérêt pour les voyages, la photographie et la découverte de nouveaux horizons."
+  ],
+  "personalInformation": [
+    {
+      "label": "Localisation",
+      "value": "Bévilard, Suisse",
+      "visible": true,
+      "order": 1
+    },
+    {
+      "label": "Origines",
+      "value": "suisse et italienne",
+      "visible": true,
+      "order": 2
+    },
+    {
+      "label": "Situation familiale",
+      "value": "en couple, un enfant",
+      "visible": true,
+      "order": 3
+    },
+    {
+      "label": "Permis de conduire",
+      "value": "catégorie B",
+      "visible": true,
+      "order": 4
+    }
+  ],
+  "values": [
+    {
+      "title": "Rigueur",
+      "description": "Accorder une attention particulière à la qualité, à la fiabilité et à la cohérence des réalisations."
+    },
+    {
+      "title": "Créativité",
+      "description": "Explorer de nouvelles approches et imaginer des solutions adaptées aux problématiques rencontrées."
+    },
+    {
+      "title": "Curiosité",
+      "description": "Apprendre continuellement, découvrir de nouvelles technologies et élargir mes domaines de compétences."
+    },
+    {
+      "title": "Engagement",
+      "description": "M’investir pleinement dans les projets, les responsabilités et la transmission des connaissances."
+    }
+  ],
+  "interests": [
+    {
+      "title": "Photographie",
+      "description": "Recherche de compositions, de perspectives et d’instants singuliers, avec une sensibilité particulière pour les paysages et le noir et blanc.",
+      "image": null,
+      "featured": true,
+      "link": {
+        "label": "Découvrir ma galerie photographique",
+        "url": "https://gallery.dolcimarco.ch",
+        "visible": true
+      }
+    },
+    {
+      "title": "Voyages",
+      "description": "Découverte de nouvelles cultures, de paysages et de destinations à travers des voyages en famille.",
+      "image": null
+    },
+    {
+      "title": "Natation",
+      "description": "Pratique sportive permettant d’entretenir un équilibre entre activité physique et professionnelle.",
+      "image": null
+    },
+    {
+      "title": "Astronomie",
+      "description": "Intérêt pour l’espace, l’observation du ciel et la compréhension de l’Univers.",
+      "image": null
+    }
+  ],
+  "contact": {
+    "title": "Échangeons",
+    "description": "Une question, un projet ou simplement l’envie d’échanger ? N’hésitez pas à me contacter.",
+    "email": "dolci.mdo@gmail.com"
+  },
+  "socialLinks": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/mwdolci"
+    },
+    {
+      "label": "LinkedIn",
+      "url": null
+    }
+  ]
+}

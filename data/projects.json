@@ -1,0 +1,299 @@
+{
+  "categories": [
+    "Développement logiciel",
+    "Développement web",
+    "Développement mobile",
+    "Data & DevOps",
+    "Innovation industrielle"
+  ],
+  "githubUrl": "https://github.com/mwdolci",
+  "projects": [
+    {
+      "id": "sumatra",
+      "title": "Sumatra",
+      "categories": [
+        "Développement mobile"
+      ],
+      "context": "Projet académique HE-Arc",
+      "description": "Application Android pour géolocaliser des photographies et les retrouver sur une carte.",
+      "objective": "Développer une application Android permettant d’associer des photographies à leur position géographique et de les retrouver sur une carte interactive.",
+      "features": [
+        "Cartographie interactive.",
+        "Géolocalisation.",
+        "Capture et enregistrement de photographies.",
+        "Stockage local des données.",
+        "Interface multilingue."
+      ],
+      "benefits": [],
+      "technologies": [
+        "Kotlin",
+        "Jetpack Compose",
+        "Material 3",
+        "MapLibre",
+        "Room",
+        "MVVM"
+      ],
+      "coverImage": null,
+      "images": [],
+      "video": null,
+      "links": {},
+      "featured": false,
+      "order": 1,
+      "visible": true
+    },
+    {
+      "id": "editeur-g-code",
+      "title": "Éditeur de G-Code",
+      "categories": [
+        "Développement logiciel"
+      ],
+      "description": "Édition et interprétation de G-Code pour simuler le comportement d’une machine-outil.",
+      "objective": "Développer un éditeur de G-Code capable d’interpréter et de simuler le comportement d’une machine-outil.",
+      "features": [],
+      "benefits": [
+        "Prédiction du temps d’usinage.",
+        "Estimation de l’usure des outils.",
+        "Simulation 3D."
+      ],
+      "benefitsTitle": "Bénéfices visés",
+      "technologies": [
+        "Python",
+        "Java"
+      ],
+      "coverImage": null,
+      "images": [],
+      "video": null,
+      "links": {},
+      "featured": false,
+      "order": 2,
+      "visible": true
+    },
+    {
+      "id": "site-college-experts",
+      "title": "Site web du collège d’experts",
+      "categories": [
+        "Développement web"
+      ],
+      "description": "Plateforme de ressources et d’information pour les apprentis, les formateurs et les experts.",
+      "objective": "Concevoir et développer un site web destiné à accompagner les apprentis, les formateurs et les experts tout au long du processus de formation.",
+      "features": [],
+      "benefits": [
+        "Centralisation des informations et des ressources.",
+        "Simplification de la communication entre les différents acteurs.",
+        "Accès facilité aux documents et aux calendriers des examens."
+      ],
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "JSON"
+      ],
+      "coverImage": null,
+      "images": [],
+      "video": null,
+      "links": {
+        "website": "https://experts-meca.ch"
+      },
+      "featured": false,
+      "order": 3,
+      "visible": true
+    },
+    {
+      "id": "filetage-brevete",
+      "title": "Procédé de filetage breveté",
+      "categories": [
+        "Innovation industrielle"
+      ],
+      "description": "Cycle de filetage conçu pour les machines-outils Tornos.",
+      "objective": "Concevoir un cycle de filetage innovant pour les machines-outils Tornos.",
+      "features": [],
+      "benefits": [
+        "Réduction du temps de cycle.",
+        "Réduction de l’usure des outils.",
+        "Diminution des risques d’amas de copeaux."
+      ],
+      "technologies": [
+        "Macro B",
+        "G-Code",
+        "SwissGT"
+      ],
+      "coverImage": null,
+      "images": [],
+      "video": null,
+      "links": {},
+      "featured": false,
+      "order": 4,
+      "visible": true
+    },
+    {
+      "id": "tableau-de-bord",
+      "title": "Tableau de bord interactif",
+      "categories": [
+        "Data & DevOps"
+      ],
+      "description": "Visualisation des activités de développement à partir des données GitLab.",
+      "objective": "Développer une solution de monitoring des activités de développement à partir des données GitLab.",
+      "features": [],
+      "benefits": [
+        "Centralisation des indicateurs.",
+        "Visualisation des activités de développement.",
+        "Aide à la prise de décision."
+      ],
+      "technologies": [
+        "Docker",
+        "GitLab",
+        "Python",
+        "API REST",
+        "Prometheus",
+        "Grafana"
+      ],
+      "coverImage": null,
+      "images": [],
+      "video": null,
+      "links": {},
+      "featured": false,
+      "order": 5,
+      "visible": true
+    },
+    {
+      "id": "polygonage-helicoidal",
+      "title": "Polygonage hélicoïdal à pas variable",
+      "categories": [
+        "Innovation industrielle"
+      ],
+      "description": "Intégration d’un cycle de polygonage hélicoïdal dans TISIS.",
+      "objective": "Intégrer un nouveau cycle d’usinage dans le logiciel TISIS.",
+      "features": [],
+      "benefits": [
+        "Permettre la réalisation d’un usinage complexe répondant à des besoins spécifiques dans le domaine des composants électroniques."
+      ],
+      "technologies": [
+        "C#",
+        "G-Code",
+        "EvoDECO"
+      ],
+      "coverImage": null,
+      "images": [],
+      "video": null,
+      "links": {},
+      "featured": false,
+      "order": 6,
+      "visible": true
+    },
+    {
+      "id": "usinabilite-sans-plomb",
+      "title": "Analyse d’usinabilité des matériaux sans plomb",
+      "categories": [
+        "Data & DevOps",
+        "Innovation industrielle"
+      ],
+      "context": "Projet académique HE-Arc",
+      "description": "Étude de matériaux sans plomb à partir de données d’usinage.",
+      "objective": "Qualifier l’usinabilité de différents matériaux sans plomb à partir de données d’usinage.",
+      "features": [],
+      "benefits": [
+        "Faciliter l’identification d’alternatives au laiton contenant du plomb."
+      ],
+      "technologies": [
+        "Python",
+        "Jupyter Notebook",
+        "NumPy",
+        "Matplotlib",
+        "Pandas"
+      ],
+      "coverImage": null,
+      "images": [],
+      "video": null,
+      "links": {},
+      "featured": false,
+      "order": 7,
+      "visible": true
+    },
+    {
+      "id": "twister",
+      "title": "Twister — Procédé de tournage innovant",
+      "categories": [
+        "Innovation industrielle"
+      ],
+      "description": "Cycle de tournage pour TISIS Optimove.",
+      "objective": "Concevoir et intégrer un nouveau cycle de tournage dans le logiciel TISIS Optimove.",
+      "features": [],
+      "benefits": [
+        "Tournage de longues portées sans recul dans le canon.",
+        "Fragmentation des copeaux.",
+        "Sécurisation du procédé d’usinage."
+      ],
+      "technologies": [
+        "C#",
+        "G-Code",
+        "SwissDECO"
+      ],
+      "coverImage": null,
+      "images": [],
+      "video": null,
+      "links": {},
+      "featured": false,
+      "order": 8,
+      "visible": true
+    },
+    {
+      "id": "difficulte-examens",
+      "title": "Calculateur de difficulté des examens",
+      "categories": [
+        "Développement logiciel"
+      ],
+      "description": "Logiciel d’évaluation de la difficulté des examens partiels du collège d’experts.",
+      "objective": "Développer un logiciel permettant au collège d’experts de qualifier la difficulté des examens partiels.",
+      "features": [],
+      "benefits": [
+        "Harmonisation de la difficulté des examens.",
+        "Aide à la validation des sujets.",
+        "Amélioration de l’équité entre les candidats."
+      ],
+      "technologies": [
+        "Python",
+        "PySide",
+        "MVC",
+        "JSON"
+      ],
+      "coverImage": null,
+      "images": [],
+      "video": null,
+      "links": {},
+      "featured": false,
+      "order": 9,
+      "visible": true
+    },
+    {
+      "id": "portfolio-photographique",
+      "title": "Portfolio photographique",
+      "categories": [
+        "Développement web"
+      ],
+      "description": "Galerie photographique en ligne avec filtres et visionneuse d’images.",
+      "objective": "Concevoir une galerie photographique en ligne avec une expérience de consultation immersive et minimaliste.",
+      "features": [
+        "Galerie dynamique.",
+        "Filtrage par catégorie.",
+        "Visionneuse d’images.",
+        "Gestion des titres et descriptions.",
+        "Interface responsive."
+      ],
+      "benefits": [],
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "JSON",
+        "GitHub Pages"
+      ],
+      "coverImage": null,
+      "images": [],
+      "video": null,
+      "links": {},
+      "featured": false,
+      "order": 10,
+      "visible": true
+    }
+  ]
+}

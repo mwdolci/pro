@@ -1,0 +1,131 @@
+{
+  "domains": [
+    {
+      "title": "Architecture logicielle",
+      "description": "Conception de solutions logicielles modulaires, évolutives et maintenables.",
+      "skills": [
+        "Architecture modulaire",
+        "Programmation orientée objet",
+        "Design patterns",
+        "Principes SOLID",
+        "Séparation des responsabilités",
+        "Conception d’API REST",
+        "Modélisation UML",
+        "MVC et MVVM"
+      ]
+    },
+    {
+      "title": "Développement logiciel",
+      "description": "Conception et développement d’applications desktop, web et mobiles.",
+      "technologies": [
+        "C#",
+        ".NET",
+        "WPF",
+        "VBA",
+        "Java",
+        "Spring Boot",
+        "PHP",
+        "Laravel",
+        "Kotlin",
+        "Jetpack Compose",
+        "Flutter",
+        "Dart",
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ]
+    },
+    {
+      "title": "Bases de données",
+      "description": "Conception, modélisation et exploitation de bases de données relationnelles.",
+      "technologies": [
+        "SQL",
+        "PostgreSQL",
+        "MySQL",
+        "SQLite",
+        "Room",
+        "JPA",
+        "Hibernate"
+      ]
+    },
+    {
+      "title": "Qualité logicielle et DevOps",
+      "description": "Mise en place de pratiques visant à améliorer la fiabilité, la maintenabilité et la qualité des logiciels.",
+      "skills": [
+        "Tests unitaires",
+        "Tests d’intégration",
+        "Revue de code",
+        "Gestion de versions",
+        "Intégration continue",
+        "Déploiement continu",
+        "Documentation technique"
+      ],
+      "technologies": [
+        "Git",
+        "GitLab",
+        "GitHub",
+        "GitLab CI/CD",
+        "MSTest",
+        "Docker",
+        "Grafana",
+        "DocFX"
+      ]
+    },
+    {
+      "title": "Gestion de projet et leadership",
+      "description": "Coordination d’équipes techniques et pilotage de projets de développement et d’innovation.",
+      "skills": [
+        "Méthodologies Agile",
+        "Scrum",
+        "Coordination d’équipes",
+        "Planification",
+        "Gestion des priorités",
+        "Analyse des besoins",
+        "Rédaction de spécifications",
+        "Définition de roadmaps",
+        "Transmission des connaissances"
+      ]
+    },
+    {
+      "title": "Ingénierie industrielle",
+      "description": "Expertise des machines-outils, des procédés d’usinage et de leur digitalisation.",
+      "skills": [
+        "Conception de postprocesseurs FAO",
+        "Programmation CNC",
+        "Usinage multiaxes",
+        "Décolletage",
+        "Simulation d’usinage",
+        "Digital Twin",
+        "Conception d’interfaces homme-machine",
+        "Industrialisation",
+        "Métrologie"
+      ],
+      "technologies": [
+        "Alphacam",
+        "TISIS",
+        "TB-DECO",
+        "Fanuc",
+        "Siemens",
+        "Heidenhain"
+      ]
+    }
+  ],
+  "languages": [
+    {
+      "name": "Français",
+      "level": null
+    },
+    {
+      "name": "Italien",
+      "level": null
+    },
+    {
+      "name": "Anglais",
+      "level": null
+    },
+    {
+      "name": "Espagnol",
+      "level": null
+    }
+  ]
+}

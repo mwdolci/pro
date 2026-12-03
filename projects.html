@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projets | Dolci Marco</title>
+  <meta name="description" content="Les projets de Dolci Marco en développement logiciel, web et mobile, Data &amp; DevOps et innovation industrielle.">
+  <link rel="canonical" href="https://pro.dolcimarco.ch/projects.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="./css/site.css">
+  <link rel="stylesheet" href="./css/projects.css">
+  <script type="module" src="./js/site.js"></script>
+  <script type="module" src="./js/projects.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="monogram" href="./" aria-label="Dolci Marco, accueil">MD<span class="accent">.</span></a>
+      <button class="menu-toggle" type="button" aria-controls="navigation" aria-expanded="false" hidden>Menu</button>
+      <nav id="navigation" aria-label="Navigation principale">
+        <ul class="nav-list">
+          <li><a href="./">Accueil</a></li>
+          <li><a href="./experience.html">Parcours</a></li>
+          <li><a href="./skills.html">Compétences</a></li>
+          <li><a href="./education.html">Formations</a></li>
+          <li><a href="./projects.html" aria-current="page">Projets</a></li>
+          <li><a href="./about.html">À propos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap inner-page projects-page" id="contenu" tabindex="-1">
+    <h1>Projets</h1>
+    <div class="project-filters" id="project-filters" role="group" aria-label="Filtrer les projets" hidden></div>
+    <p id="projects-status" class="projects-status" role="status"></p>
+    <div class="projects-grid" id="projects-grid"></div>
+    <div class="projects-github" id="projects-github"></div>
+    <noscript><p>Activez JavaScript pour afficher les projets.</p></noscript>
+    <dialog class="project-dialog" id="project-dialog" aria-labelledby="project-dialog-title">
+      <div class="project-dialog-header">
+        <h2 id="project-dialog-title"></h2>
+        <form method="dialog"><button class="button button-secondary" autofocus>Fermer</button></form>
+      </div>
+      <div class="project-dialog-content" id="project-dialog-content"></div>
+    </dialog>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>© Dolci Marco</span>
+      <ul class="footer-links" aria-label="Profils et contact">
+        <li><span data-link="github">GitHub</span></li>
+        <li><span data-link="linkedin">LinkedIn</span></li>
+        <li><span data-link="contact">Contact</span></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
