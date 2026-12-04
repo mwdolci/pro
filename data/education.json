@@ -13,17 +13,32 @@
         },
         {
           "institution": "HE-Arc",
+          "title": "CAS en développement d’applications riches",
+          "period": "2026 – Aujourd’hui",
+          "status": "En cours"
+        },
+        {
+          "institution": "HE-Arc",
           "title": "CAS en développement d’applications web",
+          "documents": [
+            { "type": "certificate", "url": "https://kdrive.infomaniak.com/app/share/3278636/dbcb2043-f8e1-4191-b8b0-3dc000ab6418" }
+          ],
           "period": "2025 – 2026"
         },
         {
           "institution": "HE-Arc",
           "title": "CAS en développement logiciel et traitement des données",
+          "documents": [
+            { "type": "certificate", "url": "https://kdrive.infomaniak.com/app/share/3278636/ad1117ee-8eb4-4323-9aec-0dac8a7f9bd9" }
+          ],
           "period": "2025"
         },
         {
           "institution": "MIT",
           "title": "Transformation digitale",
+          "documents": [
+            { "type": "certificate", "url": "https://kdrive.infomaniak.com/app/share/3278636/e111b13f-38ff-4b6d-87ca-73a45bf110c6" }
+          ],
           "period": "2022 – 2024"
         }
       ]
@@ -34,31 +49,50 @@
         {
           "institution": "CEFF",
           "title": "Contremaître d’industrie",
+          "documents": [
+            { "type": "certificate", "url": "https://kdrive.infomaniak.com/app/share/3278636/ef36151b-ce17-494e-9b26-a05668086849" }
+          ],
           "period": "2011 – 2014"
         },
         {
           "institution": "CEFF",
           "title": "Chef d’équipe en industrie",
+          "documents": [
+            { "type": "certificate", "url": "https://kdrive.infomaniak.com/app/share/3278636/cd4f18d4-f6e3-42cf-a67e-4cab6963f1a5" }
+          ],
           "period": "2009 – 2011"
         },
         {
           "institution": "Tornos / EPAM",
           "title": "Apprentissage de polymécanicien",
+          "documents": [
+            { "type": "apprenticeship", "url": "https://kdrive.infomaniak.com/app/share/3278636/9a2a0811-1bcf-4789-a891-cf15dfcf8ac9" },
+            { "type": "cfc", "url": "https://kdrive.infomaniak.com/app/share/3278636/6cac8f84-fe45-4deb-a215-46c4bf1b6f05" }
+          ],
           "period": "2005 – 2009"
         }
       ]
     },
     {
       "title": "Formation continue et perfectionnements",
+      "documents": [
+        { "type": "professionalDevelopment", "url": "https://kdrive.infomaniak.com/app/share/3278636/831117ce-03be-4b7a-b59e-6198db390ea1" }
+      ],
       "entries": [
         {
           "institution": "CIP",
           "title": "Initiation en horlogerie",
+          "documents": [
+            { "type": "certificate", "url": "https://kdrive.infomaniak.com/app/share/3278636/ada275bc-5b2a-450b-9c0b-9b69c4a2a149" }
+          ],
           "period": "2018"
         },
         {
           "institution": "CIP",
           "title": "Coaching",
+          "documents": [
+            { "type": "certificate", "url": "https://kdrive.infomaniak.com/app/share/3278636/5e45ddcc-9305-44ff-b54b-851ab0fd95a7" }
+          ],
           "period": "2017 – 2018"
         },
         {
@@ -70,21 +104,33 @@
         {
           "institution": "Avenir formation",
           "title": "Anglais",
+          "documents": [
+            { "type": "certificate", "url": "https://kdrive.infomaniak.com/app/share/3278636/f57cc704-c6f4-46db-b16e-d6b42013193d" }
+          ],
           "period": "2015 – 2016"
         },
         {
           "institution": "Avenir formation",
           "title": "Gestion de projet",
+          "documents": [
+            { "type": "certificate", "url": "https://kdrive.infomaniak.com/app/share/3278636/cf6c4ab0-b5ce-4ed0-acbc-8dd0944567e4" }
+          ],
           "period": "2011"
         },
         {
           "institution": "Avenir formation",
           "title": "Organisation industrielle",
+          "documents": [
+            { "type": "certificate", "url": "https://kdrive.infomaniak.com/app/share/3278636/b2bd6db2-0c81-4c99-a676-bee25a21b8cd" }
+          ],
           "period": "2011"
         },
         {
           "institution": "École italienne",
           "title": "Italien",
+          "documents": [
+            { "type": "certificate", "url": "https://kdrive.infomaniak.com/app/share/3278636/ac1cb11a-cc91-42e7-8ef8-55f3e131e6de" }
+          ],
           "period": "1997 – 2004"
         }
       ]

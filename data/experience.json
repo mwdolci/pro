@@ -5,6 +5,9 @@
       "organizations": [
         {
           "name": "MW Programmation SA",
+          "website": "https://mwprog.ch/",
+          "attestationUrl": "https://kdrive.infomaniak.com/app/share/3278636/e0306f6a-da04-49ee-82b3-537af9bf80f9",
+          "attestationLabel": "Certificat de travail",
           "roles": [
             {
               "title": "Développeur et responsable de projet",
@@ -49,7 +52,10 @@
           ]
         },
         {
-          "name": "Tornos",
+          "name": "Tornos SA",
+          "website": "https://www.ch.tornos.com/fr",
+          "attestationUrl": "https://kdrive.infomaniak.com/app/share/3278636/32eb193a-5ad8-48e4-bd1e-cf4fb6afd181",
+          "attestationLabel": "Certificat de travail",
           "roles": [
             {
               "title": "Machine Application Software & HMI Concept Leader",
@@ -74,17 +80,7 @@
             {
               "title": "Apprenti polymécanicien",
               "start": 2005,
-              "end": 2009,
-              "categories": [
-                {
-                  "items": [
-                    "Fabrication sur machines conventionnelles et CNC.",
-                    "Décolletage.",
-                    "Montage mécanique et électrique.",
-                    "Métrologie."
-                  ]
-                }
-              ]
+              "end": 2009
             }
           ],
           "highlights": {
@@ -133,7 +129,10 @@
       "title": "Engagements et responsabilités",
       "organizations": [
         {
-          "name": "Collège d’experts francophones pour les métiers mécaniques CFC et AFP",
+          "name": "Collège d’experts Berne francophone pour les métiers mécaniques",
+          "website": "https://experts-meca.ch/",
+          "attestationUrl": "https://kdrive.infomaniak.com/app/share/3278636/08bea2e4-52bd-4b49-bf03-ca022091a52b",
+          "attestationLabel": "Attestation d’expert",
           "roles": [
             {
               "title": "Chef expert adjoint et responsable IT",

@@ -95,7 +95,15 @@ function renderRole(role) {
 function renderOrganization(organization) {
   const item = element('li', null, 'experience-organization');
   const heading = element('div', null, 'experience-heading experience-organization-heading');
-  const name = element('h3', organization.name);
+  const name = element('h3');
+  const websiteUrl = resourceUrl(organization.website);
+  if (websiteUrl) {
+    const link = element('a', organization.name, 'experience-website');
+    link.href = websiteUrl.href;
+    name.append(link);
+  } else {
+    name.textContent = organization.name;
+  }
   const logoUrl = resourceUrl(organization.logo);
 
   if (logoUrl) {
@@ -113,6 +121,15 @@ function renderOrganization(organization) {
   const dates = organizationPeriod(organization.roles);
   heading.append(name, period(dates.start, dates.end));
   item.append(heading);
+
+  if (Object.hasOwn(organization, 'attestationUrl')) {
+    const url = resourceUrl(organization.attestationUrl);
+    if (url) {
+      appendLinks(item, [{ label: organization.attestationLabel || 'Consulter l’attestation', url: url.href }]);
+    } else {
+      item.append(element('p', 'Attestation · Lien à venir', 'experience-attestation-pending'));
+    }
+  }
 
   const roles = element('ol', null, 'experience-roles');
   roles.setAttribute('role', 'list');

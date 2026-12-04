@@ -105,9 +105,8 @@ function renderInterests(interests) {
   const block = section('Centres d’intérêt', 'about-interests');
   const grid = element('div', null, 'about-interests-grid');
 
-  for (const { title, description, image, link, featured } of interests) {
+  for (const { title, description, image, link } of interests) {
     const article = element('article', null, 'about-interest');
-    if (featured) article.classList.add('about-interest-featured');
 
     const text = element('div');
     text.append(element('h3', title));

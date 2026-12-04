@@ -6,11 +6,8 @@
       "skills": [
         "Architecture modulaire",
         "Programmation orientée objet",
-        "Design patterns",
-        "Principes SOLID",
         "Séparation des responsabilités",
         "Conception d’API REST",
-        "Modélisation UML",
         "MVC et MVVM"
       ]
     },
@@ -21,6 +18,7 @@
         "C#",
         ".NET",
         "WPF",
+        "Python",
         "VBA",
         "Java",
         "Spring Boot",
@@ -44,8 +42,7 @@
         "MySQL",
         "SQLite",
         "Room",
-        "JPA",
-        "Hibernate"
+        "JPA"
       ]
     },
     {
@@ -90,23 +87,21 @@
       "title": "Ingénierie industrielle",
       "description": "Expertise des machines-outils, des procédés d’usinage et de leur digitalisation.",
       "skills": [
-        "Conception de postprocesseurs FAO",
         "Programmation CNC",
+        "Conception de postprocesseurs FAO",
         "Usinage multiaxes",
         "Décolletage",
-        "Simulation d’usinage",
-        "Digital Twin",
         "Conception d’interfaces homme-machine",
-        "Industrialisation",
         "Métrologie"
       ],
       "technologies": [
+        "G-Code",
+        "Macro B",
+        "Macro Exec",
         "Alphacam",
         "TISIS",
         "TB-DECO",
-        "Fanuc",
-        "Siemens",
-        "Heidenhain"
+        "CNC"
       ]
     }
   ],
@@ -121,10 +116,6 @@
     },
     {
       "name": "Anglais",
-      "level": null
-    },
-    {
-      "name": "Espagnol",
       "level": null
     }
   ]
